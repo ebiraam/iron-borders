@@ -76,3 +76,5 @@ Plain JavaScript with no build step. The host's browser runs the battle in `js/s
 ## Credits
 
 Uses [PeerJS](https://peerjs.com/) under the MIT License. Its license is in the `lib` folder.
+
+Made by [ebiraam](https://github.com/ebiraam) with help from [Claude](https://claude.com/claude-code), an AI assistant by Anthropic.
